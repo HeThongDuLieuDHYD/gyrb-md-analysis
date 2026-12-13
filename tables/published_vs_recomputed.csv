@@ -1,0 +1,15 @@
+stage,compound_no,name,published_mean,published_sd,recomputed_mean,recomputed_sd,recomputed_per_rep,mean_unchanged,frac_in_pocket_recomputed
+50,5,Princepin,6.00,0.00,6.00,0.00,6;6;6,yes,1.0000
+50,6,Epicatechin gallate,6.00,0.00,6.00,0.00,6;6;6,yes,1.0000
+50,21,Ellagic acid,5.67,0.47,5.67,0.47,6;5;6,yes,1.0000
+50,25,Isodemethylwedelolactone,5.67,0.47,5.00,0.00,5;5;5,no,1.0000
+50,30,Digalloyl-HHDP-glucoside,6.67,0.47,5.67,0.47,5;6;6,no,1.0000
+50,39,Hesperetin 7-O-glucoside,6.00,0.81,4.67,0.47,4;5;5,no,1.0000
+50,43,"1,2,6-Tri-O-galloyl-beta-D-glucose",6.00,0.00,6.33,0.47,6;7;6,no,1.0000
+100,5,Princepin,6.00,0.00,6.33,0.47,7;6;6,no,1.0000
+100,6,Epicatechin gallate,5.00,0.00,5.00,0.00,5;5;5,yes,1.0000
+100,21,Ellagic acid,4.67,0.47,4.33,0.47,5;4;4,no,1.0000
+100,25,Isodemethylwedelolactone,4.00,0.82,4.00,0.82,4;5;3,yes,1.0000
+100,30,Digalloyl-HHDP-glucoside,6.00,0.00,6.00,0.00,6;6;6,yes,1.0000
+100,39,Hesperetin 7-O-glucoside,4.33,0.47,5.00,0.82,4;6;5,no,1.0000
+100,43,"1,2,6-Tri-O-galloyl-beta-D-glucose",5.67,0.47,5.67,0.47,6;6;5,yes,1.0000

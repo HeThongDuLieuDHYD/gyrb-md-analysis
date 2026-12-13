@@ -1,0 +1,12 @@
+# local inputs and intermediates, never committed
+deposit/
+matrices/
+*.npz
+*.xtc
+*.tpr
+*.trr
+*.cpt
+
+__pycache__/
+*.pyc
+.DS_Store

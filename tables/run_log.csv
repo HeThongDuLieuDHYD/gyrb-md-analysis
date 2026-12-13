@@ -1,0 +1,214 @@
+stage,compound_no,replicate,start_utc,end_utc,wall_hours,ns_requested,ns_completed,frames_total,complete,restarted_from_checkpoint,ld_seed,notes
+100,5,1,2026-07-24 15:55:10,2026-07-24 20:44:25,4.82,100.0,100.0,10001,yes,no,614395584,"scheduler: OK, 4.8h"
+100,5,2,2026-07-24 15:55:10,2026-07-24 20:44:26,4.82,100.0,100.0,10001,yes,no,691753634,"scheduler: OK, 4.8h"
+100,5,3,2026-07-24 20:44:29,2026-07-25 01:33:56,4.82,100.0,100.0,10001,yes,no,1829687570,"scheduler: OK, 4.8h"
+100,6,1,2026-07-24 16:01:19,2026-07-24 20:59:12,4.96,100.0,100.0,10001,yes,no,1878308783,"scheduler: OK, 5.0h"
+100,6,2,2026-07-24 20:59:14,2026-07-25 01:56:36,4.96,100.0,100.0,10001,yes,no,6641954,"scheduler: OK, 5.0h"
+100,6,3,2026-07-24 20:59:15,2026-07-25 01:56:36,4.96,100.0,100.0,10001,yes,no,1415701919,"scheduler: OK, 5.0h"
+100,21,1,2026-07-24 11:04:42,2026-07-24 16:00:36,4.93,100.0,100.0,10001,yes,no,1093218633,"scheduler: OK, 4.9h"
+100,21,2,2026-07-24 16:00:41,2026-07-24 20:56:41,4.93,100.0,100.0,10001,yes,no,787496156,"scheduler: OK, 4.9h"
+100,21,3,2026-07-24 16:00:42,2026-07-24 20:56:42,4.93,100.0,100.0,10001,yes,no,466684905,"scheduler: OK, 4.9h"
+100,25,1,2026-07-24 20:56:46,2026-07-25 01:52:49,4.93,100.0,100.0,10001,yes,no,1750840181,"scheduler: OK, 4.9h"
+100,25,2,2026-07-24 20:56:47,2026-07-25 01:52:50,4.93,100.0,100.0,10001,yes,no,419052540,"scheduler: OK, 4.9h"
+100,25,3,2026-07-25 01:52:55,2026-07-25 04:56:11,3.05,100.0,100.0,10001,yes,no,1790470741,"scheduler: OK, 3.1h"
+100,30,1,2026-07-24 11:04:15,2026-07-24 16:01:16,4.95,100.0,100.0,10001,yes,no,1930023074,"scheduler: OK, 5.0h"
+100,30,2,2026-07-24 11:04:15,2026-07-24 16:01:16,4.95,100.0,100.0,10001,yes,no,948201638,"scheduler: OK, 5.0h"
+100,30,3,2026-07-24 16:01:18,2026-07-24 20:59:11,4.96,100.0,100.0,10001,yes,no,202437453,"scheduler: OK, 5.0h"
+100,39,1,2026-07-24 20:44:29,2026-07-25 01:33:57,4.82,100.0,100.0,10001,yes,no,1977518242,"scheduler: OK, 4.8h"
+100,39,2,2026-07-25 01:33:59,2026-07-25 04:13:43,2.66,100.0,100.0,10001,yes,no,1454484719,"scheduler: OK, 2.7h"
+100,39,3,2026-07-24 11:04:43,2026-07-24 16:00:37,4.93,100.0,100.0,10001,yes,no,1317009279,"scheduler: OK, 4.9h"
+100,43,1,2026-07-25 01:56:39,2026-07-25 04:32:42,2.6,100.0,100.0,10001,yes,no,352136073,"scheduler: OK, 2.6h"
+100,43,2,2026-07-24 11:04:27,2026-07-24 15:55:06,4.84,100.0,100.0,10001,yes,no,34158199,"scheduler: OK, 4.8h"
+100,43,3,2026-07-24 11:04:27,2026-07-24 15:55:06,4.84,100.0,100.0,10001,yes,no,963149495,"scheduler: OK, 4.8h"
+50,1,1,2026-07-17 08:16:59,2026-07-17 13:22:55,5.1,50.0,50.0,5001,yes,no,1042282091,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,1,2,2026-07-17 08:16:59,2026-07-17 13:27:14,5.17,50.0,50.0,5001,yes,no,1398100344,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,1,3,2026-07-17 08:16:59,2026-07-17 13:21:41,5.08,50.0,50.0,5001,yes,no,1287970367,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,2,1,2026-07-17 08:16:59,2026-07-17 13:27:32,5.18,50.0,50.0,5001,yes,no,1198129281,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,2,2,2026-07-17 13:21:41,2026-07-17 18:27:39,5.1,50.0,50.0,5001,yes,no,46447178,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,2,3,2026-07-17 13:22:56,2026-07-17 18:29:05,5.1,50.0,50.0,5001,yes,no,1355090986,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,3,1,2026-07-17 13:27:14,2026-07-17 18:35:43,5.14,50.0,50.0,5001,yes,no,1382734389,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,3,2,2026-07-17 13:27:33,2026-07-17 18:36:26,5.15,50.0,50.0,5001,yes,no,1365668618,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,3,3,2026-07-17 18:27:39,2026-07-17 23:34:32,5.11,50.0,50.0,5001,yes,no,650318260,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,4,1,2026-07-17 18:29:05,2026-07-17 23:35:19,5.1,50.0,50.0,5001,yes,no,11018906,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,4,2,2026-07-17 18:35:43,2026-07-17 23:48:23,5.21,50.0,50.0,5001,yes,no,1807956645,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,4,3,2026-07-17 18:36:26,2026-07-17 23:48:25,5.2,50.0,50.0,5001,yes,no,1925599883,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,5,1,2026-07-17 23:34:32,2026-07-18 04:35:47,5.02,50.0,50.0,5001,yes,no,860028348,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,5,2,2026-07-17 23:35:20,2026-07-18 04:36:12,5.01,50.0,50.0,5001,yes,no,131157291,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,5,3,2026-07-17 23:48:24,2026-07-18 04:53:19,5.08,50.0,50.0,5001,yes,no,306815895,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,6,1,2026-07-17 23:48:25,2026-07-18 04:53:50,5.09,50.0,50.0,5001,yes,no,372374089,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,6,2,2026-07-18 04:35:47,2026-07-18 09:34:54,4.99,50.0,50.0,5001,yes,no,1767885282,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,6,3,2026-07-18 04:36:12,2026-07-18 09:35:31,4.99,50.0,50.0,5001,yes,no,1785466945,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,7,1,2026-07-18 04:53:19,2026-07-18 09:55:10,5.03,50.0,50.0,5001,yes,no,488174964,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,7,2,2026-07-18 04:53:50,2026-07-18 09:56:03,5.04,50.0,50.0,5001,yes,no,1695899290,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,7,3,2026-07-18 09:34:54,2026-07-18 14:32:43,4.96,50.0,50.0,5001,yes,no,228340301,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,8,1,2026-07-18 09:35:31,2026-07-18 14:32:09,4.94,50.0,50.0,5001,yes,no,1988418359,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,8,2,2026-07-18 09:55:10,2026-07-18 14:57:15,5.03,50.0,50.0,5001,yes,no,1356860294,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,8,3,2026-07-18 09:56:03,2026-07-18 14:58:23,5.04,50.0,50.0,5001,yes,no,1323037707,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,9,1,2026-07-18 14:32:09,2026-07-18 19:33:08,5.02,50.0,50.0,5001,yes,no,1270609884,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,9,2,2026-07-18 14:32:43,2026-07-18 19:34:03,5.02,50.0,50.0,5001,yes,no,1782460464,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,9,3,2026-07-18 14:57:16,2026-07-18 20:00:34,5.05,50.0,50.0,5001,yes,no,605718045,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,10,1,2026-07-18 14:58:23,2026-07-18 20:03:10,5.08,50.0,50.0,5001,yes,no,1945817222,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,10,2,2026-07-18 19:33:08,2026-07-19 00:32:33,4.99,50.0,50.0,5001,yes,no,634042170,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,10,3,2026-07-18 19:34:03,2026-07-19 00:34:07,5.0,50.0,50.0,5001,yes,no,728768216,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,11,1,2026-07-18 20:00:34,2026-07-19 01:03:59,5.06,50.0,50.0,5001,yes,no,58975553,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,11,2,2026-07-18 20:03:11,2026-07-19 01:06:42,5.06,50.0,50.0,5001,yes,no,805058329,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,11,3,2026-07-19 00:32:33,2026-07-19 05:32:31,5.0,50.0,50.0,5001,yes,no,1920929762,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,12,1,2026-07-19 00:34:07,2026-07-19 05:34:50,5.01,50.0,50.0,5001,yes,no,918857087,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,12,2,2026-07-19 01:03:59,2026-07-19 06:06:05,5.04,50.0,50.0,5001,yes,no,133592543,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,12,3,2026-07-19 01:06:42,2026-07-19 06:08:15,5.03,50.0,50.0,5001,yes,no,1201934558,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,13,1,2026-07-19 05:32:31,2026-07-19 10:32:19,5.0,50.0,50.0,5001,yes,no,1514837063,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,13,2,2026-07-19 05:34:51,2026-07-19 10:35:21,5.01,50.0,50.0,5001,yes,no,1031968064,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,13,3,2026-07-19 06:06:06,2026-07-19 11:08:56,5.05,50.0,50.0,5001,yes,no,1060607085,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,14,1,2026-07-19 06:08:15,2026-07-19 11:11:20,5.05,50.0,50.0,5001,yes,no,1498305946,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,14,2,2026-07-19 10:32:19,2026-07-19 15:33:59,5.03,50.0,50.0,5001,yes,no,92139705,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,14,3,2026-07-19 10:35:21,2026-07-19 15:36:27,5.02,50.0,50.0,5001,yes,no,1722304974,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,15,1,2026-07-19 11:08:56,2026-07-19 16:15:06,5.1,50.0,50.0,5001,yes,no,1139419890,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,15,2,2026-07-19 11:11:20,2026-07-19 16:16:55,5.09,50.0,50.0,5001,yes,no,1479848538,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,15,3,2026-07-19 15:33:59,2026-07-19 20:36:54,5.05,50.0,50.0,5001,yes,no,358793603,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,16,1,2026-07-19 15:36:28,2026-07-19 20:40:10,5.06,50.0,50.0,5001,yes,no,50433365,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,16,2,2026-07-19 16:15:06,2026-07-19 21:19:46,5.08,50.0,50.0,5001,yes,no,645403769,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,16,3,2026-07-19 16:16:55,2026-07-19 21:20:32,5.06,50.0,50.0,5001,yes,no,860813158,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,17,1,2026-07-19 20:36:54,2026-07-20 01:36:15,4.99,50.0,50.0,5001,yes,no,646147550,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,17,2,2026-07-19 20:40:10,2026-07-20 01:39:36,4.99,50.0,50.0,5001,yes,no,630820095,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,17,3,2026-07-19 21:19:46,2026-07-20 02:22:19,5.04,50.0,50.0,5001,yes,no,1064910037,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,18,1,2026-07-19 21:20:32,2026-07-20 02:23:21,5.05,50.0,50.0,5001,yes,no,1936075589,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,18,2,2026-07-20 01:36:15,2026-07-20 06:36:35,5.01,50.0,50.0,5001,yes,no,606201310,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,18,3,2026-07-20 01:39:36,2026-07-20 06:39:47,5.0,50.0,50.0,5001,yes,no,163261108,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,19,1,2026-07-20 02:22:19,2026-07-20 07:25:31,5.05,50.0,50.0,5001,yes,no,1016551242,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,19,2,2026-07-20 02:23:21,2026-07-20 07:26:28,5.05,50.0,50.0,5001,yes,no,1382591537,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,19,3,2026-07-20 06:36:35,2026-07-20 11:38:01,5.02,50.0,50.0,5001,yes,no,1488832641,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,20,1,2026-07-20 06:39:47,2026-07-20 11:40:41,5.01,50.0,50.0,5001,yes,no,716303942,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,20,2,2026-07-20 07:25:31,2026-07-20 12:29:47,5.07,50.0,50.0,5001,yes,no,1306505243,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,20,3,2026-07-20 07:26:28,2026-07-20 12:30:40,5.07,50.0,50.0,5001,yes,no,1972129519,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,21,1,2026-07-20 11:38:02,2026-07-20 16:31:05,4.88,50.0,50.0,5001,yes,no,188588838,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,21,2,2026-07-20 11:40:41,2026-07-20 16:32:17,4.86,50.0,50.0,5001,yes,no,584132350,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,21,3,2026-07-20 12:29:47,2026-07-20 15:05:29,2.6,50.0,50.0,5001,yes,no,266004447,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,22,1,2026-07-17 08:19:04,2026-07-17 13:25:07,5.1,50.0,50.0,5001,yes,no,1517945972,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,22,2,2026-07-17 08:19:04,2026-07-17 13:25:54,5.11,50.0,50.0,5001,yes,no,1157873541,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,22,3,2026-07-17 08:19:04,2026-07-17 13:30:47,5.2,50.0,50.0,5001,yes,no,1691900262,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,23,1,2026-07-17 08:19:04,2026-07-17 13:23:07,5.07,50.0,50.0,5001,yes,no,857891848,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,23,2,2026-07-17 08:19:04,2026-07-17 13:23:14,5.07,50.0,50.0,5001,yes,no,1957025837,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,23,3,2026-07-17 08:19:04,2026-07-17 13:23:54,5.08,50.0,50.0,5001,yes,no,822414877,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,24,1,2026-07-17 08:19:04,2026-07-17 13:33:45,5.24,50.0,50.0,5001,yes,no,1924882361,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,24,2,2026-07-17 08:19:04,2026-07-17 13:22:15,5.05,50.0,50.0,5001,yes,no,211400200,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,24,3,2026-07-17 13:22:16,2026-07-17 18:23:26,5.02,50.0,50.0,5001,yes,no,175128505,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,25,1,2026-07-17 13:23:07,2026-07-17 18:24:55,5.03,50.0,50.0,5001,yes,no,926527432,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,25,2,2026-07-17 13:23:15,2026-07-17 18:23:51,5.01,50.0,50.0,5001,yes,no,720694831,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,25,3,2026-07-17 13:23:54,2026-07-17 18:25:34,5.03,50.0,50.0,5001,yes,no,1761223161,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,26,1,2026-07-17 13:25:07,2026-07-17 18:26:55,5.03,50.0,50.0,5001,yes,no,128196820,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,26,2,2026-07-17 13:25:54,2026-07-17 18:29:37,5.06,50.0,50.0,5001,yes,no,1720735930,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,26,3,2026-07-17 13:30:47,2026-07-17 18:39:06,5.14,50.0,50.0,5001,yes,no,353559375,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,27,1,2026-07-17 13:33:45,2026-07-17 18:41:54,5.14,50.0,50.0,5001,yes,no,747340,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,27,2,2026-07-17 18:23:27,2026-07-17 23:30:00,5.11,50.0,50.0,5001,yes,no,1937474742,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,27,3,2026-07-17 18:23:51,2026-07-17 23:27:31,5.06,50.0,50.0,5001,yes,no,1123205358,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,28,1,2026-07-17 18:24:55,2026-07-17 23:31:53,5.12,50.0,50.0,5001,yes,no,1563334307,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,28,2,2026-07-17 18:25:35,2026-07-17 23:30:19,5.08,50.0,50.0,5001,yes,no,82555977,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,28,3,2026-07-17 18:26:55,2026-07-17 23:29:29,5.04,50.0,50.0,5001,yes,no,418852000,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,29,1,2026-07-17 18:29:38,2026-07-17 23:35:48,5.1,50.0,50.0,5001,yes,no,397986183,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,29,2,2026-07-17 18:39:06,2026-07-17 23:49:39,5.18,50.0,50.0,5001,yes,no,1821592142,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,29,3,2026-07-17 18:41:55,2026-07-17 23:52:58,5.18,50.0,50.0,5001,yes,no,704479915,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,30,1,2026-07-17 23:27:31,2026-07-18 04:30:50,5.06,50.0,50.0,5001,yes,no,1525913807,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,30,2,2026-07-17 23:29:29,2026-07-18 04:32:01,5.04,50.0,50.0,5001,yes,no,1587514101,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,30,3,2026-07-17 23:30:00,2026-07-18 04:31:54,5.03,50.0,50.0,5001,yes,no,1305941546,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,31,1,2026-07-17 23:30:19,2026-07-18 04:37:54,5.13,50.0,50.0,5001,yes,no,1928286649,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,31,2,2026-07-17 23:31:53,2026-07-18 04:34:01,5.04,50.0,50.0,5001,yes,no,1401980920,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,31,3,2026-07-17 23:35:48,2026-07-18 04:42:59,5.12,50.0,50.0,5001,yes,no,1318899909,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,32,1,2026-07-17 23:49:39,2026-07-18 04:59:37,5.17,50.0,50.0,5001,yes,no,1478649515,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,32,2,2026-07-17 23:52:58,2026-07-18 05:01:37,5.14,50.0,50.0,5001,yes,no,1206868651,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,32,3,2026-07-18 04:30:51,2026-07-18 09:31:51,5.02,50.0,50.0,5001,yes,no,41035302,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,33,1,2026-07-18 04:31:54,2026-07-18 09:31:07,4.99,50.0,50.0,5001,yes,no,666596351,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,33,2,2026-07-18 04:32:01,2026-07-18 09:32:48,5.01,50.0,50.0,5001,yes,no,77861345,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,33,3,2026-07-18 04:34:01,2026-07-18 09:33:06,4.98,50.0,50.0,5001,yes,no,729980625,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,34,1,2026-07-18 04:37:55,2026-07-18 09:39:26,5.03,50.0,50.0,5001,yes,no,1040627501,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,34,2,2026-07-18 04:42:59,2026-07-18 09:44:23,5.02,50.0,50.0,5001,yes,no,232757039,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,34,3,2026-07-18 04:59:37,2026-07-18 10:10:10,5.18,50.0,50.0,5001,yes,no,209012763,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,35,1,2026-07-18 05:01:38,2026-07-18 10:11:20,5.16,50.0,50.0,5001,yes,no,1760914611,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,35,2,2026-07-18 09:31:07,2026-07-18 14:30:15,4.99,50.0,50.0,5001,yes,no,1312460585,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,35,3,2026-07-18 09:31:52,2026-07-18 14:33:01,5.02,50.0,50.0,5001,yes,no,1019102511,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,36,1,2026-07-18 09:32:48,2026-07-18 14:33:52,5.02,50.0,50.0,5001,yes,no,1626425301,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,36,2,2026-07-18 09:33:06,2026-07-18 14:32:38,4.99,50.0,50.0,5001,yes,no,1841954799,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,36,3,2026-07-18 09:39:27,2026-07-18 14:41:14,5.03,50.0,50.0,5001,yes,no,264065384,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,37,1,2026-07-18 09:44:24,2026-07-18 14:45:46,5.02,50.0,50.0,5001,yes,no,1473401119,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,37,2,2026-07-18 10:10:11,2026-07-18 15:19:08,5.15,50.0,50.0,5001,yes,no,1773038675,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,37,3,2026-07-18 10:11:20,2026-07-18 15:20:22,5.15,50.0,50.0,5001,yes,no,993571942,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,38,1,2026-07-18 14:30:15,2026-07-18 19:31:57,5.03,50.0,50.0,5001,yes,no,1371468312,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,38,2,2026-07-18 14:32:38,2026-07-18 19:32:08,4.99,50.0,50.0,5001,yes,no,221624315,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,38,3,2026-07-18 14:33:01,2026-07-18 19:33:59,5.02,50.0,50.0,5001,yes,no,1857499822,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,39,1,2026-07-18 14:33:53,2026-07-18 19:34:04,5.0,50.0,50.0,5001,yes,no,1637648450,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,39,2,2026-07-18 14:41:15,2026-07-18 19:43:08,5.03,50.0,50.0,5001,yes,no,51872911,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,39,3,2026-07-18 14:45:46,2026-07-18 19:48:10,5.04,50.0,50.0,5001,yes,no,112858373,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,40,1,2026-07-18 15:19:09,2026-07-18 20:29:53,5.18,50.0,50.0,5001,yes,no,965638710,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,40,2,2026-07-18 15:20:22,2026-07-18 20:30:48,5.17,50.0,50.0,5001,yes,no,1484029507,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,40,3,2026-07-18 19:31:57,2026-07-19 00:31:24,4.99,50.0,50.0,5001,yes,no,1830102635,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,41,1,2026-07-18 19:32:08,2026-07-19 00:31:36,4.99,50.0,50.0,5001,yes,no,397387663,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,41,2,2026-07-18 19:33:59,2026-07-19 00:36:33,5.04,50.0,50.0,5001,yes,no,1760417070,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,41,3,2026-07-18 19:34:04,2026-07-19 00:35:49,5.03,50.0,50.0,5001,yes,no,559234096,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,42,1,2026-07-18 19:43:08,2026-07-19 00:43:56,5.01,50.0,50.0,5001,yes,no,430381035,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,42,2,2026-07-18 19:48:10,2026-07-19 00:48:49,5.01,50.0,50.0,5001,yes,no,300440822,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,42,3,2026-07-18 20:29:54,2026-07-19 01:34:24,5.08,50.0,50.0,5001,yes,no,1207533499,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,43,1,2026-07-18 20:30:48,2026-07-19 01:39:11,5.14,50.0,50.0,5001,yes,no,520411294,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,43,2,2026-07-19 00:31:25,2026-07-19 05:32:35,5.02,50.0,50.0,5001,yes,no,1956130823,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,43,3,2026-07-19 00:31:36,2026-07-19 05:31:26,5.0,50.0,50.0,5001,yes,no,802514176,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,44,1,2026-07-19 00:35:49,2026-07-19 05:36:42,5.01,50.0,50.0,5001,yes,no,1943532785,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,44,2,2026-07-19 00:36:33,2026-07-19 05:38:34,5.03,50.0,50.0,5001,yes,no,155300660,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,44,3,2026-07-19 00:43:57,2026-07-19 05:49:05,5.09,50.0,50.0,5001,yes,no,1110695913,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,45,1,2026-07-19 00:48:49,2026-07-19 05:53:37,5.08,50.0,50.0,5001,yes,no,1986241323,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,45,2,2026-07-19 01:34:24,2026-07-19 06:42:30,5.13,50.0,50.0,5001,yes,no,225170162,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,45,3,2026-07-19 01:39:11,2026-07-19 06:47:51,5.14,50.0,50.0,5001,yes,no,1561661276,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,46,1,2026-07-19 05:31:26,2026-07-19 10:31:38,5.0,50.0,50.0,5001,yes,no,1018688357,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,46,2,2026-07-19 05:32:36,2026-07-19 10:33:47,5.02,50.0,50.0,5001,yes,no,381135624,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,46,3,2026-07-19 05:36:43,2026-07-19 10:40:44,5.07,50.0,50.0,5001,yes,no,692288287,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,47,1,2026-07-19 05:38:34,2026-07-19 10:40:44,5.04,50.0,50.0,5001,yes,no,1514621850,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,47,2,2026-07-19 05:49:05,2026-07-19 10:54:27,5.09,50.0,50.0,5001,yes,no,1897751447,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,47,3,2026-07-19 05:53:38,2026-07-19 10:57:41,5.07,50.0,50.0,5001,yes,no,1014066078,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,48,1,2026-07-19 06:42:30,2026-07-19 11:51:25,5.15,50.0,50.0,5001,yes,no,1550682679,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,48,2,2026-07-19 06:47:51,2026-07-19 11:58:35,5.18,50.0,50.0,5001,yes,no,666859489,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,48,3,2026-07-19 10:31:38,2026-07-19 15:30:04,4.97,50.0,50.0,5001,yes,no,438361484,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,49,1,2026-07-19 10:33:47,2026-07-19 15:35:03,5.02,50.0,50.0,5001,yes,no,1497052876,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,49,2,2026-07-19 10:40:44,2026-07-19 15:41:58,5.02,50.0,50.0,5001,yes,no,717846802,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,49,3,2026-07-19 10:40:45,2026-07-19 15:41:45,5.02,50.0,50.0,5001,yes,no,661452804,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,50,1,2026-07-19 10:54:27,2026-07-19 15:54:51,5.01,50.0,50.0,5001,yes,no,1005508899,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,50,2,2026-07-19 10:57:41,2026-07-19 16:01:09,5.06,50.0,50.0,5001,yes,no,281945532,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,50,3,2026-07-19 11:51:25,2026-07-19 16:57:40,5.1,50.0,50.0,5001,yes,no,1204717290,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,51,1,2026-07-19 11:58:35,2026-07-19 17:07:35,5.15,50.0,50.0,5001,yes,no,1309833701,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,51,2,2026-07-19 15:30:05,2026-07-19 20:29:26,4.99,50.0,50.0,5001,yes,no,1332710413,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,51,3,2026-07-19 15:35:03,2026-07-19 20:35:12,5.0,50.0,50.0,5001,yes,no,868707623,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,52,1,2026-07-19 15:41:45,2026-07-19 20:43:13,5.02,50.0,50.0,5001,yes,no,763804085,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,52,2,2026-07-19 15:41:58,2026-07-19 20:43:38,5.03,50.0,50.0,5001,yes,no,636534969,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,52,3,2026-07-19 15:54:52,2026-07-19 20:57:56,5.05,50.0,50.0,5001,yes,no,1091602517,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,53,1,2026-07-19 16:01:09,2026-07-19 21:03:33,5.04,50.0,50.0,5001,yes,no,1910720513,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,53,2,2026-07-19 16:57:40,2026-07-19 22:06:22,5.14,50.0,50.0,5001,yes,no,1794955794,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,53,3,2026-07-19 17:07:36,2026-07-19 22:16:07,5.14,50.0,50.0,5001,yes,no,1814073226,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,54,1,2026-07-19 20:29:26,2026-07-20 01:28:15,4.98,50.0,50.0,5001,yes,no,301548632,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,54,2,2026-07-19 20:35:12,2026-07-20 01:34:12,4.98,50.0,50.0,5001,yes,no,1359543658,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,54,3,2026-07-19 20:43:13,2026-07-20 01:44:38,5.02,50.0,50.0,5001,yes,no,1906525524,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,55,1,2026-07-19 20:43:39,2026-07-20 01:44:32,5.01,50.0,50.0,5001,yes,no,852844135,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,55,2,2026-07-19 20:57:56,2026-07-20 02:01:13,5.05,50.0,50.0,5001,yes,no,1848137805,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,55,3,2026-07-19 21:03:33,2026-07-20 02:07:08,5.06,50.0,50.0,5001,yes,no,450450589,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,56,1,2026-07-19 22:06:22,2026-07-20 03:14:57,5.14,50.0,50.0,5001,yes,no,1925195151,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,56,2,2026-07-19 22:16:07,2026-07-20 03:24:37,5.14,50.0,50.0,5001,yes,no,1163083923,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,56,3,2026-07-20 01:28:15,2026-07-20 06:27:30,4.99,50.0,50.0,5001,yes,no,37522905,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,57,1,2026-07-20 01:34:12,2026-07-20 06:33:47,4.99,50.0,50.0,5001,yes,no,1197213278,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,57,2,2026-07-20 01:44:32,2026-07-20 06:47:59,5.06,50.0,50.0,5001,yes,no,1042670360,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,57,3,2026-07-20 01:44:39,2026-07-20 06:46:31,5.03,50.0,50.0,5001,yes,no,292946052,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,58,1,2026-07-20 02:01:14,2026-07-20 07:04:10,5.05,50.0,50.0,5001,yes,no,468339505,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,58,2,2026-07-20 02:07:08,2026-07-20 07:08:00,5.01,50.0,50.0,5001,yes,no,1115733936,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,58,3,2026-07-20 03:14:57,2026-07-20 08:23:04,5.14,50.0,50.0,5001,yes,no,1636955088,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,59,1,2026-07-20 03:24:37,2026-07-20 08:33:11,5.14,50.0,50.0,5001,yes,no,1899404906,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,59,2,2026-07-20 06:27:30,2026-07-20 11:27:07,4.99,50.0,50.0,5001,yes,no,1619701979,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,59,3,2026-07-20 06:33:48,2026-07-20 11:33:43,5.0,50.0,50.0,5001,yes,no,1892939041,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,60,1,2026-07-20 06:46:32,2026-07-20 11:46:56,5.01,50.0,50.0,5001,yes,no,128771485,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,60,2,2026-07-20 06:48:00,2026-07-20 11:48:10,5.0,50.0,50.0,5001,yes,no,423614235,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,60,3,2026-07-20 07:04:10,2026-07-20 12:06:17,5.04,50.0,50.0,5001,yes,no,1833796210,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,61,1,2026-07-20 07:08:01,2026-07-20 12:10:57,5.05,50.0,50.0,5001,yes,no,569281408,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,61,2,2026-07-20 08:23:05,2026-07-20 13:31:39,5.14,50.0,50.0,5001,yes,no,662363742,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,61,3,2026-07-20 08:33:12,2026-07-20 13:40:24,5.12,50.0,50.0,5001,yes,no,897928402,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,62,1,2026-07-20 11:27:07,2026-07-20 16:27:48,5.01,50.0,50.0,5001,yes,no,1955741787,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,62,2,2026-07-20 11:33:44,2026-07-20 16:34:54,5.02,50.0,50.0,5001,yes,no,579842249,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,62,3,2026-07-20 11:46:56,2026-07-20 16:47:15,5.01,50.0,50.0,5001,yes,no,1882965785,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,63,1,2026-07-20 11:48:10,2026-07-20 16:47:42,4.99,50.0,50.0,5001,yes,no,1375059016,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,63,2,2026-07-20 12:06:17,2026-07-20 17:07:15,5.02,50.0,50.0,5001,yes,no,1910070488,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,63,3,2026-07-20 12:10:57,2026-07-20 17:09:31,4.98,50.0,50.0,5001,yes,no,1664915170,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
+50,64,1,2026-07-20 13:31:39,2026-07-20 18:33:12,5.03,50.0,50.0,5001,yes,no,1087754118,end_utc = mtime of prod_r1.gro in the deposit archive; one launch line in prod_seeds.log
+50,64,2,2026-07-20 13:40:24,2026-07-20 18:37:25,4.95,50.0,50.0,5001,yes,no,696678668,end_utc = mtime of prod_r2.gro in the deposit archive; one launch line in prod_seeds.log
+50,64,3,2026-07-20 16:27:49,2026-07-20 19:04:19,2.61,50.0,50.0,5001,yes,no,1685220963,end_utc = mtime of prod_r3.gro in the deposit archive; one launch line in prod_seeds.log
