@@ -1,0 +1,22 @@
+{
+  "upload_type": "software",
+  "title": "gyrb-md-analysis: analysis code and derived tables for the Helicobacter pylori GyrB ATPase contact analysis",
+  "description": "Analysis code and derived tables for the molecular-dynamics part of the Helicobacter pylori GyrB ATPase virtual-screening study. The scripts read the deposited trajectories, recompute the per-residue contact analysis under both atom selections and at three distance cutoffs, and write the ranking, run-log, convergence and replicate-variance tables used in the manuscript. The trajectories themselves are deposited separately; see the related identifiers.",
+  "creators": [
+    {
+      "name": "Vo, Thanh Phong",
+      "affiliation": "University of Medicine and Pharmacy at Ho Chi Minh City",
+      "orcid": "0009-0006-0715-6173"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "molecular dynamics", "DNA gyrase B", "GyrB", "Helicobacter pylori",
+    "GROMACS", "contact analysis", "reproducibility", "ATPase domain"
+  ],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.21817183", "relation": "references", "resource_type": "dataset", "scheme": "doi"},
+    {"identifier": "10.5281/zenodo.21817193", "relation": "references", "resource_type": "dataset", "scheme": "doi"}
+  ]
+}

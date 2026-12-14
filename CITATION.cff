@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below."
+title: "gyrb-md-analysis: analysis code and derived tables for the Helicobacter pylori GyrB ATPase contact analysis"
+authors:
+  - family-names: "Vo"
+    given-names: "Thanh Phong"
+    orcid: "https://orcid.org/0009-0006-0715-6173"
+    affiliation: "University of Medicine and Pharmacy at Ho Chi Minh City"
+version: "1.0.0"
+date-released: "2026-12-14"
+license: MIT
+repository-code: "https://github.com/HeThongDuLieuDHYD/gyrb-md-analysis"
