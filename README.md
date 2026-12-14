@@ -145,8 +145,10 @@ interval for every compound.
 
 **The threshold sensitivity is not flat.** Across the nine combinations of cutoff and
 occupancy threshold, the top seven at 50 ns overlaps the published lead set by four to
-six of seven on the seven-residue score, and by two to four once Gly99 and Lys101 are
-dropped. The leading group's membership moves with the threshold.
+six of seven on the seven-residue score, and by one to five once Gly99 and Lys101 are
+dropped. Scores are means over three replicates and tie heavily at rank 7, so each
+overlap is a range over the selections the ties allow, not a single number. The leading
+group's membership moves with the threshold.
 
 ## Licence
 
