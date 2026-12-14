@@ -53,6 +53,20 @@ the trajectories are read exactly once.
 | `convergence_per_run.csv` | 213 | equilibration point, autocorrelation time, effective sample size, block-averaged standard errors |
 | `replicate_variance.csv` | 71 | between- against within-replicate variance, per compound and stage |
 
+### Where these tables appear in the paper
+
+| Table | What it is used for |
+|---|---|
+| `per_residue_contacts.csv` | Figure 4b, filtered to 50 ns and 0.40 nm with the three replicates pooled, and Figure 5f, filtered to 100 ns and kept per replicate |
+| `per_residue_contacts_heavy_atom.csv` | the atom-selection sensitivity check described in Methods |
+| `contact_scores_per_run.csv` | the per-run contact scores behind Figure 4 and Table 4 |
+| `sensitivity_cutoff_occupancy.csv` | the cutoff and occupancy grid, Supplementary Table S6 |
+| `ranking_50ns.csv` | the 50 ns ranking in Figure 4 and the confidence intervals quoted in the Discussion |
+| `ranking_100ns.csv` | Table 4 |
+| `published_vs_recomputed.csv` | the recomputation statement in Methods and the matching point of the response to reviewers |
+| `run_log.csv` | the per-run supplementary table: start, end, wall time, completed length, restarts and seeds |
+| `convergence_per_run.csv`, `replicate_variance.csv` | the convergence and replicate-variance statements in Methods |
+
 ## Definitions
 
 Set in `build_tables.py` and nowhere else.
