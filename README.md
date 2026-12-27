@@ -31,6 +31,18 @@ logs/      the 64 launch logs the run log is built from
 | `build_runlog.py` | the deposit archives and `logs/prod_seeds/` | `run_log.csv` |
 | `convergence_and_variance.py` | those matrices | `convergence_per_run.csv`, `replicate_variance.csv` |
 | `verify_tables.py` | `tables/` | nothing; prints one line per consistency check |
+| `ramachandran.py` | a PDB file and the six Top8000 contour tables beside it | nothing; prints the favoured / allowed / outlier counts for the residue range given |
+
+`ramachandran.py` stands apart from the pipeline above: it takes no environment
+variables and reads no deposit. It classifies backbone geometry against the Top8000
+reference contours under the MolProbity criteria (favoured at a reference density of at
+least 0.02; allowed at 0.0005 general, 0.0010 glycine/proline/Ile-Val/pre-proline, 0.0020
+cis-proline), using the six `rama8000-*.data` tables that sit beside it. It is the script
+behind the receptor-geometry figures quoted in the Methods. Run it as
+`python3 scripts/ramachandran.py <file.pdb> <chain> <first> <last>`; on the AlphaFold
+model AF-P55992-F1 version 6, chain A, residues 1 to 232, it scores 231 residues and
+reports 97.84 % favoured, 2.16 % allowed and no outliers. The MolProbity web service
+itself is not used.
 
 `recompute_contacts.py` is the only script that touches a trajectory. It streams each
 `.xtc` out of the archive, writes the distance matrix and deletes the extracted copy, so
